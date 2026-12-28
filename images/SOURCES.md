@@ -1,12 +1,12 @@
-# Image sources
+# Temporary image sources
 
-All six images below are downloaded local copies from Unsplash and used for illustration until Camp Style Burger photos are available. Unsplash's license permits free commercial and non-commercial use; attribution is appreciated but not required.
+These temporary illustrations are local WebP copies. The high-resolution originals are kept outside the website folder. Each source page was opened and visually checked for visible people, brands, logos, and packaging text before use. Pexels marks these photos as free to use.
 
-- `hero-burger-meal.jpg` — Lee Milo, “Burger, fries, and drink on a metal tray”: https://unsplash.com/photos/burger-fries-and-drink-on-a-metal-tray-sXT5Cwmvpb8
-- `veg-burger.jpg` — Markus Spiske, “Burger with vegetable”: https://unsplash.com/photos/burger-with-vegetable-nwLe7057AdY
-- `chicken-burger.jpg` — Eiliv Aceron, “Burger on white and red paper” / fried chicken sandwich: https://unsplash.com/photos/burger-on-white-and-red-paper-5nvt9BrLaAc
-- `fries.jpg` — Vera Cho, “French fries in fry basket”: https://unsplash.com/photos/french-fries-in-fry-basket-lv7H9OKj_f4
-- `soft-drink.jpg` — Andrey Ilkevich, “A bottle of soda”: https://unsplash.com/photos/a-bottle-of-soda-y1J53_wjmuY
-- `bournvita.jpg` — Nik, “Milk chocolate”: https://unsplash.com/photos/milk-chocolate-0A0sjUBh__Q
-
-License: https://unsplash.com/license
+- `hero-combo.webp` — burger, fries and drink: [Pexels photo 19247564](https://www.pexels.com/photo/close-up-of-a-burger-french-fries-and-a-drink-19247564/)
+- `veg-burger.webp` — vegetable burger: [Pexels photo 20722041](https://www.pexels.com/photo/burger-with-vegetables-20722041/)
+- `paneer-burger.webp` — paneer tikka burgers: [Pexels photo 41695128](https://www.pexels.com/photo/paneer-tikka-burgers-with-fresh-lettuce-41695128/)
+- `chicken-burger.webp` — chicken burger: [Pexels photo 7963093](https://www.pexels.com/photo/photograph-of-a-chicken-burger-7963093/)
+- `fries.webp` — French fries: [Pexels photo 8272619](https://www.pexels.com/photo/macro-shot-of-french-fries-8272619/)
+- `cold-drink.webp` — unbranded iced drink: [Pexels photo 7376921](https://www.pexels.com/photo/a-glass-of-icy-cold-drinks-with-ice-cubes-7376921/)
+- `cold-coffee.webp` — cold coffee: [Pexels photo 16398253](https://www.pexels.com/photo/cold-black-coffee-in-glass-cup-16398253/)
+- `chocolate-milk.webp` — chocolate milk drink for BournVita: [Pexels photo 9730380](https://www.pexels.com/photo/chocolate-milkshake-in-a-glass-9730380/)
