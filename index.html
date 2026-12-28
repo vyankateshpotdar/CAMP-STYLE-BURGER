@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="description" content="Camp Style Burger — big burgers, bold flavours, quick delivery." />
+    <title>Camp Style Burger | Big Burgers. Bold Flavours.</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header" data-sticky-header>
+        <a class="brand" href="#top" aria-label="Camp Style Burger home">
+          <span class="brand-mark" aria-hidden="true">CS</span>
+          <span>Camp Style<br /><em>Burger</em></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="cart-trigger header-cart" type="button" data-open-cart aria-label="Open cart, 0 items">
+          <span class="cart-icon" aria-hidden="true"><svg viewBox="0 0 24 24" role="presentation"><path d="M3 4h2l2.1 10.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 1.9-1.4L20.5 8H7"/><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg></span>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Fresh off the grill · Pune</p>
+            <h1 id="hero-title">Big Burgers.<br /><span>Bold Flavours.</span></h1>
+            <p class="hero-intro">Crispy, cheesy, saucy stacks made for hungry people. Pick your favourite, add a side, and get it moving.</p>
+            <div class="hero-actions">
+              <a class="button button-yellow" href="#menu">Order now <span aria-hidden="true">↘</span></a>
+              <a class="text-link" href="#about">Why Camp Style?</a>
+            </div>
+            <div class="hero-meta" aria-label="Store highlights">
+              <span><strong>₹70</strong> starting price</span>
+              <span><strong>5</strong> menu sections</span>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <img src="images/hero-burger-meal.jpg" alt="Burger, fries and cold drink" fetchpriority="high" />
+            <span class="photo-caption">Burger · fries · drink</span>
+          </div>
+        </section>
+
+        <section class="menu-section" id="menu" aria-labelledby="menu-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">The menu</p>
+              <h2 id="menu-title">Build your order.</h2>
+            </div>
+              <p class="section-support">Made to order. Add what you want, then checkout in one tap.</p>
+          </div>
+          <div class="category-tabs" role="tablist" aria-label="Menu categories">
+            <button class="category-tab is-active" type="button" role="tab" aria-selected="true" data-category="all">All <span>28</span></button>
+            <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="veg">Veg <span>8</span></button>
+            <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="chicken">Chicken <span>8</span></button>
+            <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="combos">Combos <span>4</span></button>
+            <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="drinks">Drinks <span>3</span></button>
+            <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="fries">Fries <span>5</span></button>
+          </div>
+          <div class="menu-grid" data-menu-grid aria-live="polite"></div>
+          <p class="image-note">Images for illustration. Replace stock photos with Camp Style Burger photos when ready.</p>
+        </section>
+
+        <section class="about-section" id="about" aria-labelledby="about-title">
+          <div>
+            <p class="eyebrow">About the shop</p>
+            <h2 id="about-title">Good food.<br />Great mood.</h2>
+          </div>
+          <div class="about-points">
+            <article><span>01</span><div><h3>Fresh from the counter</h3><p>Pick a burger, add a side, and we will make it to order.</p></div></article>
+            <article><span>02</span><div><h3>Pickup or delivery</h3><p>Order ahead for pickup or send your favourites home.</p></div></article>
+            <article><span>03</span><div><h3>Veg and chicken</h3><p>Burgers, combos, fries and drinks for the whole crew.</p></div></article>
+          </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+          <div>
+            <p class="eyebrow">Find us</p>
+            <h2 id="contact-title">Pull up hungry.</h2>
+            <p>Opposite MIT Corner,<br />above Boston Tea Cafe<br />Pincode 412201</p>
+          </div>
+          <div class="contact-actions">
+            <a class="contact-card" href="tel:+919373194093"><span>Call the counter</span><strong>9373194093</strong></a>
+            <a class="contact-card" href="tel:+919850912842"><span>Second line</span><strong>9850912842</strong></a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer"><span>Camp Style Burger</span><span>Fresh · Tasty · Always</span></footer>
+    </div>
+
+    <div class="backdrop" data-close-cart></div>
+    <aside class="cart-drawer" aria-label="Shopping cart" aria-hidden="true" data-cart-drawer>
+      <div class="drawer-head">
+        <div><p class="eyebrow">Your order</p><h2>Cart <span data-cart-count>0</span></h2></div>
+        <button class="icon-button" type="button" data-close-cart aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items" data-cart-items></div>
+      <div class="cart-empty" data-cart-empty>
+        <div class="empty-mark" aria-hidden="true">＋</div>
+        <h3>Your cart is waiting.</h3>
+        <p>Add a burger, fries or a drink to get started.</p>
+        <button class="button button-yellow" type="button" data-close-cart>Browse the menu</button>
+      </div>
+      <div class="cart-summary" data-cart-summary hidden>
+        <div class="summary-row"><span>Subtotal</span><strong data-cart-total>₹0</strong></div>
+        <p class="delivery-note">Delivery charge, if any, will be confirmed on WhatsApp.</p>
+        <div class="summary-actions"><button class="button button-quiet" type="button" data-clear-cart>Clear cart</button><button class="button button-red" type="button" data-open-checkout>Checkout</button></div>
+      </div>
+    </aside>
+
+    <dialog class="checkout-dialog" data-checkout-dialog>
+      <form method="dialog" class="checkout-form" data-checkout-form>
+        <div class="drawer-head"><div><p class="eyebrow">Almost there</p><h2>Checkout</h2></div><button class="icon-button" type="submit" value="cancel" aria-label="Close checkout">×</button></div>
+        <p class="form-intro">Tell us where to send the good stuff. We will open WhatsApp with your complete order.</p>
+        <div class="form-grid">
+          <label>Full name<input name="name" type="text" autocomplete="name" required placeholder="Your name" /></label>
+          <label>Phone number<input name="phone" type="tel" autocomplete="tel" required inputmode="tel" pattern="[0-9+ ()-]{10,}" placeholder="10-digit number" /></label>
+        </div>
+        <fieldset><legend>How do you want it?</legend><div class="choice-row"><label class="choice"><input type="radio" name="fulfilment" value="Pickup" checked /> <span>Pickup</span></label><label class="choice"><input type="radio" name="fulfilment" value="Delivery" /> <span>Delivery</span></label></div></fieldset>
+        <label class="address-field" data-address-field>Delivery address<input name="address" type="text" autocomplete="street-address" placeholder="Required for delivery" /></label>
+        <label>Notes <span class="optional">optional</span><textarea name="notes" rows="3" placeholder="Extra sauce, no onions, landmark…"></textarea></label>
+        <p class="form-error" data-form-error role="alert"></p>
+        <button class="button button-red button-full" type="submit" data-whatsapp-order>Order on WhatsApp <span aria-hidden="true">↗</span></button>
+        <p class="form-footnote">A ready-to-send message opens in WhatsApp. Nothing is charged on this site.</p>
+      </form>
+    </dialog>
+
+    <div class="mobile-order-bar" data-mobile-order-bar>
+      <div><strong data-mobile-count>0 items</strong><span data-mobile-total>₹0</span></div>
+      <button class="button button-yellow" type="button" data-open-cart>View cart</button>
+    </div>
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
