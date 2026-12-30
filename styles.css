@@ -168,7 +168,7 @@ h1 span { color:var(--yellow); }
   .category-tabs { margin-right:-16px; margin-left:-16px; padding-right:16px; padding-left:16px; }
   .menu-grid { gap:34px; }
   .menu-group-heading h3 { font-size:28px; }
-  .food-card { display:grid; grid-template-columns:104px minmax(0,1fr); }
+  .food-card.has-photo { display:grid; grid-template-columns:104px minmax(0,1fr); }
   .food-card-visual { height:104px; border-right:1px solid var(--line); border-bottom:0; }
   .food-card-body { min-height:104px; padding:12px; }
   .food-card h3 { font-size:22px; }

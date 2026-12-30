@@ -36,14 +36,14 @@ const state = { category:'all', cart:loadCart() };
 const money = value => `₹${value.toLocaleString('en-IN')}`;
 const categoryLabel = category => ({ veg:'Veg burger', chicken:'Chicken burger', combos:'Combo', drinks:'Drink', fries:'Fries & extras' }[category]);
 const photoFor = item => {
-  if (item.id === 'paneer' || item.id === 'paneer-jumbo') return ['images/paneer-burger.webp', 'Paneer burger'];
-  if (item.category === 'veg') return ['images/veg-burger.webp', 'Veg burger'];
-  if (item.category === 'chicken') return ['images/chicken-burger.webp', 'Chicken burger'];
+  if (item.id === 'paneer' || item.id === 'paneer-jumbo') return ['images/shop-paneer-burger.webp', 'Camp Style Burger paneer burger'];
+  if (item.category === 'veg') return ['images/shop-veg-burger.webp', 'Camp Style Burger veg burger'];
+  if (item.category === 'chicken') return ['images/shop-chicken-burger.webp', 'Camp Style Burger chicken burger'];
   if (item.category === 'combos') return ['images/hero-combo.webp', 'Burger, fries and drink combo'];
   if (item.id === 'cold-coffee') return ['images/cold-coffee.webp', 'Cold coffee'];
   if (item.id === 'bournvita') return ['images/chocolate-milk.webp', 'Chocolate milk drink'];
   if (item.category === 'drinks') return ['images/cold-drink.webp', 'Cold drink'];
-  if (item.category === 'fries') return ['images/fries.webp', 'French fries'];
+  if (item.category === 'fries') return ['images/shop-fries.webp', 'Camp Style Burger fries'];
   return null;
 };
 let lastFocused = null;
@@ -79,7 +79,7 @@ function renderMenu() {
       : `<button class="add-button" type="button" data-add="${item.id}">Add</button>`;
     const [photo, alt] = photoFor(item) || [];
     const visual = photo ? `<img class="food-card-image" src="${photo}" alt="${alt}" loading="lazy" decoding="async">` : '';
-    return `<article class="food-card"><div class="food-card-visual">${visual}</div><div class="food-card-body"><div class="food-card-top"><div><h3>${item.name}</h3>${mark}</div><strong class="food-price">${money(item.price)}</strong></div><div class="food-card-actions">${action}<button class="buy-button" type="button" data-buy="${item.id}">Buy now</button></div></div></article>`;
+    return `<article class="food-card${photo ? ' has-photo' : ''}">${photo ? `<div class="food-card-visual">${visual}</div>` : ''}<div class="food-card-body"><div class="food-card-top"><div><h3>${item.name}</h3>${mark}</div><strong class="food-price">${money(item.price)}</strong></div><div class="food-card-actions">${action}<button class="buy-button" type="button" data-buy="${item.id}">Buy now</button></div></div></article>`;
   };
   if (state.category !== 'all') {
     grid.classList.add('is-filtered');
